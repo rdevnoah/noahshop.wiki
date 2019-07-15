@@ -100,5 +100,6 @@
     - Lettuce Connector Configuration
   - CartVo (RedisHash)
   - 장바구니 : Redis 연동 테스트
+  - Logging 처리 : Logging 항목 정리 및 적용
 
   
