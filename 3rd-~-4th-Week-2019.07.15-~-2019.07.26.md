@@ -86,6 +86,7 @@
 ------
 
 ### ETC Todo
+- 제출양식(작업계획 & API 작업 결과 양식) Pretty Form 찾기
 
 - 테스트 DB Column 구성
 
