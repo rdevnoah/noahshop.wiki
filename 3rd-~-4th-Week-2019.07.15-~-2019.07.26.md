@@ -93,7 +93,7 @@
 
 - Spring Data Redis 테스트
 
-  - Redis 설치 
+  - ~~Redis 설치~~
   - Lettuce vs ~~Jedis~~
     - Lettuce Connector Configuration
   - 장바구니 : Redis 연동 테스트
