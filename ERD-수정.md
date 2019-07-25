@@ -13,7 +13,7 @@
 1. Category - category_Child, category_parent 추가
 2. option_child : 상품 여러 옵션 조합을 위해 product_Detail에 다중으로 연결
 3. PK type serial8 미사용 : db에서 seq 생성후 사용.
-
+_ _ _
 
 ### 2019.07.25
 
