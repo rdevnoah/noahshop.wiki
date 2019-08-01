@@ -8,3 +8,4 @@
 [2nd week](https://github.com/rdevnoah/noahshop/wiki/2nd-Week-2019.07.08-~-2019.07.12)
 
 [3rd~4th week](https://github.com/rdevnoah/noahshop/wiki/3rd-~-4th-Week-2019.07.15-~-2019.07.26)
+- [Test Database 환경 및 Test Data Query](https://github.com/rdevnoah/noahshop/wiki/Test-Database-%ED%99%98%EA%B2%BD-%EB%B0%8F-Test-Data-Query)
