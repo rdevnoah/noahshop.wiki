@@ -107,7 +107,7 @@
 ### 바로가기 Link
 
 1. Test Database 환경 및 Test Data Query [link](https://github.com/rdevnoah/noahshop/wiki/Test-Database-%ED%99%98%EA%B2%BD-%EB%B0%8F-Test-Data-Query)
-2. MSA를 기반한 API 서버 구현 시 기존 목표와 현재 구성 [link]
+2. MSA를 기반한 API 서버 구현 시 기존 목표와 현재 구성 [[link](https://github.com/rdevnoah/noahshop/wiki/MSA%EB%A5%BC-%EA%B8%B0%EB%B0%98%ED%95%9C-API-%EC%84%9C%EB%B2%84-%EA%B5%AC%ED%98%84-%EC%8B%9C-%EA%B8%B0%EC%A1%B4-%EB%AA%A9%ED%91%9C%EC%99%80-%ED%98%84%EC%9E%AC-%EA%B5%AC%EC%84%B1)]
 3. 개인정보 암호화 방식 선택 [link]
 4. DB테이블 수정사항 [link] 
 5. Redis를 이용한 장바구니 구현 과정 [link]
