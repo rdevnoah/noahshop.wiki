@@ -112,7 +112,14 @@
 4. DB테이블 수정사항 [[link](https://github.com/rdevnoah/noahshop/wiki/ERD-%EC%88%98%EC%A0%95)] 
 5. Redis를 이용한 장바구니 구현 과정 [[link](https://github.com/rdevnoah/noahshop/wiki/Redis%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EA%B5%AC%ED%98%84-%EA%B3%BC%EC%A0%95)]
 
-
+#### 부족한 사항
+1. Transaction 처리 미흡
+2. Validation 처리 미흡
+3. 상품 주문 여러 옵션 테스트 미흡
+4. Security 추가 한 뒤 구현할 Password 암호화 미완
+5. Redis를 사용하지만, Redis에 저장된 데이터도 dump해서 따로 저장할 방법 강구
+6. TDD 실패하는 케이스 테스트 미흡
+7. 데이터를 가져오기만 하고 Frontend Server에 위임하는 행위들이 많음
 
 ### Progress
 
