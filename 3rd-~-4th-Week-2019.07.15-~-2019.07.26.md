@@ -117,41 +117,41 @@
 
 #### 작업계획
 
-| API 목록                      | URL                                          | 예상일정   | 예상소요시간 | 개발일정   | 개발시간 | 작업결과서 |
-| ----------------------------- | -------------------------------------------- | ---------- | ------------ | ---------- | -------- | ---------- |
-| 회원가입 API                  | PUT<br />/api/user/join                      | 2019.07.16 | 3H           | 2019.07.16 | 4H 30M   | link..     |
-| ID 중복확인API                | GET<br />/api/user/checkId/{id}              | 2019.07.16 | 1H           | 2019.07.16 | 1H       | link..     |
-| 관리자옵션등록API             | PUT<br />/api/admin/option                   | 2019.07.17 | 1H           | 2019.07.17 | 1H       | link       |
-| 관리자카테고리등록API         | PUT<br />/api/admin/category                 | 2019.07.18 | 1H           | 2019.07.18 | 40M      | link       |
-| **DB테이블 수정**             |                                              |            |              | 2019.07.18 | 2H       | link       |
-| 관리자상품등록API             | PUT<br />/api/admin/product                  | 2019.07.18 | 1H           | 2019.07.23 | 2H       | link       |
-| **DB테이블 수정**             |                                              |            |              | 2019.07.25 | 2H       | link       |
-| 상품상세보기API               | GET:/api/product/detail/{no}                 | 2019.07.25 | 1H           | 2019.07.25 | 2H       | link       |
-| 주문등록API                   | PUT:/api/order                               | 2019.07.26 | 2H           | 2019.07.29 | 1H       | link       |
-| 메인상품목록API               | GET<br />/                                   | 2019.07.18 | 1H           | 2019.07.30 | 1H       | link       |
-| 카테고리별상품목록API         | GET<br />/api/product/{categoryNo}           | 2019.07.19 | 2H           | 2019.07.19 | 30M      | link       |
-| 회원주문내역API               | GET<br />/api/user/orderlist/{no}            | 2019.07.22 | 3H           | 2019.07.29 | 30M      | link       |
-| 개인정보수정가져오기API       | GET<br />/api/user/modifyform/{no}           | 2019.07.30 | 30           | 2019.07.30 | 20M      | link       |
-| 개인정보수정API               | PUT<br />/api/user/modify                    | 2019.07.22 | 2H           | 2019.07.30 | 30M      | link       |
-| 관리자회원리스트API           | GET<br />/api/admin/user/list                | 2019.07.23 | 2H           | 2019.07.30 | 30M      | link       |
-| 관리자회원검색API             | GET<br />/api/admin/user/search/{id}         | 2019.07.30 | 30M          | 2019.07.30 | 20M      | link       |
-| 관리자주문리스트API           | GET<br />/api/admin/order/list               | 2019.07.23 | 2H           | 2019.07.29 | 30M      | link       |
-| 관리자상품리스트API           | GET<br />/api/admin/product/list             | 2019.07.30 | 30M          | 2019.07.30 | 30M      | link       |
-| 관리자상품상세정보API         | GET<br />/api/admin/product/detail/{no}      | 2019.07.30 | 30M          | 2019.07.30 | 30M      | link       |
-| 관리자상품수정폼가져오기API   | GET<br />/api/admin/product/modifyform/{no}  | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link       |
-| 관리자상품재고수정API         | POST<br />/api/amin/product                  | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link       |
-| 관리자주문상세정보가져오기API | GET<br />/api/admin/order/detail/{no}        | 2019.07.30 | 1H           | 2019.07.30 | 40M      | link       |
-| 관리자메인진열상품리스트API   | GET<br />/api/admin/product/dpmain           | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link       |
-| 관리자메인상품추가API         | PUT<br />/api/admin/product/dpmain           | 2019.07.31 | 30M          | 2019.07.31 | 15M      | link       |
-| 관리자메인상품삭제API         | DELETE<br />/api/admin/product/dpmain/delete | 2019.07.31 | 30M          | 2019.07.31 | 15M      | link       |
-| 관리자카테고리리스트API       | GET<br />/api/admin/category                 | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link       |
-| 관리자Parent카테고리등록API   | PUT<br />/api/admin/category                 | 2019.07.30 | 30M          | 2019.07.30 | 40M      | link       |
-| 관리자Child카테고리등록API    | PUT<br />/api/admin/category/{no}            | 2019.07.30 | 30M          | 2019.07.30 | 15M      | link       |
-| 관리자Child카테고리삭제API    | DELETE<br />/api/admin/category/child/{no}   | 2019.07.31 | 30M          | 2019.07.31 | 30M      | link       |
-| 관리자Parent카테고리삭제API   | DELETE<br />/api/admin/category/parent/{no}  | 2019.07.31 | 30M          | 2019.07.31 | 40M      | link       |
-| 비회원주문내역API             | GET<br />/api/user/order/nomember            | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link       |
-| 회원장바구니등록API           | PUT<br />/api/cart                           | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link       |
-| 로그인API                     | POST<br />/api/user/login                    | 2019.07.31 | 30M          | 2019.07.31 | 30M      | link       |
+| API 목록                      | URL                                          | 예상일정   | 예상소요시간 | 개발일정   | 개발시간 | 작업결과서                                                   |
+| ----------------------------- | -------------------------------------------- | ---------- | ------------ | ---------- | -------- | ------------------------------------------------------------ |
+| 회원가입 API                  | PUT<br />/api/user/join                      | 2019.07.16 | 3H           | 2019.07.16 | 4H 30M   | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/회원가입API))] |
+| ID 중복확인API                | GET<br />/api/user/checkId/{id}              | 2019.07.16 | 1H           | 2019.07.16 | 1H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/ID중복확인API))] |
+| 관리자옵션등록API             | PUT<br />/api/admin/option                   | 2019.07.17 | 1H           | 2019.07.17 | 1H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/회원가입API))] |
+| 관리자카테고리등록API         | PUT<br />/api/admin/category                 | 2019.07.18 | 1H           | 2019.07.18 | 40M      | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/관리자카테고리등록API))] |
+| **DB테이블 수정**             |                                              |            |              | 2019.07.18 | 2H       |                                                              |
+| 관리자상품등록API             | PUT<br />/api/admin/product                  | 2019.07.18 | 1H           | 2019.07.23 | 2H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/관리자상품등록API))] |
+| **DB테이블 수정**             |                                              |            |              | 2019.07.25 | 2H       |                                                              |
+| 상품상세보기API               | GET:/api/product/detail/{no}                 | 2019.07.25 | 1H           | 2019.07.25 | 2H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/상품상세보기API))] |
+| 주문등록API                   | PUT:/api/order                               | 2019.07.26 | 2H           | 2019.07.29 | 1H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/주문등록API))] |
+| 메인상품목록API               | GET<br />/                                   | 2019.07.18 | 1H           | 2019.07.30 | 1H       | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/메인상품목록API))] |
+| 카테고리별상품목록API         | GET<br />/api/product/{categoryNo}           | 2019.07.19 | 2H           | 2019.07.19 | 30M      | [[link]([https://github.com/rdevnoah/noahshop/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85API](https://github.com/rdevnoah/noahshop/wiki/관리자카테고리등록API))] |
+| 회원주문내역API               | GET<br />/api/user/orderlist/{no}            | 2019.07.22 | 3H           | 2019.07.29 | 30M      | link                                                         |
+| 개인정보수정가져오기API       | GET<br />/api/user/modifyform/{no}           | 2019.07.30 | 30           | 2019.07.30 | 20M      | link                                                         |
+| 개인정보수정API               | PUT<br />/api/user/modify                    | 2019.07.22 | 2H           | 2019.07.30 | 30M      | link                                                         |
+| 관리자회원리스트API           | GET<br />/api/admin/user/list                | 2019.07.23 | 2H           | 2019.07.30 | 30M      | link                                                         |
+| 관리자회원검색API             | GET<br />/api/admin/user/search/{id}         | 2019.07.30 | 30M          | 2019.07.30 | 20M      | link                                                         |
+| 관리자주문리스트API           | GET<br />/api/admin/order/list               | 2019.07.23 | 2H           | 2019.07.29 | 30M      | link                                                         |
+| 관리자상품리스트API           | GET<br />/api/admin/product/list             | 2019.07.30 | 30M          | 2019.07.30 | 30M      | link                                                         |
+| 관리자상품상세정보API         | GET<br />/api/admin/product/detail/{no}      | 2019.07.30 | 30M          | 2019.07.30 | 30M      | link                                                         |
+| 관리자상품수정폼가져오기API   | GET<br />/api/admin/product/modifyform/{no}  | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link                                                         |
+| 관리자상품재고수정API         | POST<br />/api/amin/product                  | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link                                                         |
+| 관리자주문상세정보가져오기API | GET<br />/api/admin/order/detail/{no}        | 2019.07.30 | 1H           | 2019.07.30 | 40M      | link                                                         |
+| 관리자메인진열상품리스트API   | GET<br />/api/admin/product/dpmain           | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link                                                         |
+| 관리자메인상품추가API         | PUT<br />/api/admin/product/dpmain           | 2019.07.31 | 30M          | 2019.07.31 | 15M      | link                                                         |
+| 관리자메인상품삭제API         | DELETE<br />/api/admin/product/dpmain/delete | 2019.07.31 | 30M          | 2019.07.31 | 15M      | link                                                         |
+| 관리자카테고리리스트API       | GET<br />/api/admin/category                 | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link                                                         |
+| 관리자Parent카테고리등록API   | PUT<br />/api/admin/category                 | 2019.07.30 | 30M          | 2019.07.30 | 40M      | link                                                         |
+| 관리자Child카테고리등록API    | PUT<br />/api/admin/category/{no}            | 2019.07.30 | 30M          | 2019.07.30 | 15M      | link                                                         |
+| 관리자Child카테고리삭제API    | DELETE<br />/api/admin/category/child/{no}   | 2019.07.31 | 30M          | 2019.07.31 | 30M      | link                                                         |
+| 관리자Parent카테고리삭제API   | DELETE<br />/api/admin/category/parent/{no}  | 2019.07.31 | 30M          | 2019.07.31 | 40M      | link                                                         |
+| 비회원주문내역API             | GET<br />/api/user/order/nomember            | 2019.07.31 | 30M          | 2019.07.31 | 20M      | link                                                         |
+| 회원장바구니등록API           | PUT<br />/api/cart                           | 2019.07.31 | 1H           | 2019.07.31 | 1H       | link                                                         |
+| 로그인API                     | POST<br />/api/user/login                    | 2019.07.31 | 30M          | 2019.07.31 | 30M      | link                                                         |
 
 
 
