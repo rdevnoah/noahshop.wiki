@@ -38,8 +38,8 @@
 
 | API 목록     | URL    | 예상일정   | 예상소요시간 | 개발일정   | 개발시간 | 작업결과서                |
 | ------------ | ------ | ---------- | ------------ | ---------- | -------- | ------------------------- |
-| 로그인 API   | /login | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link](#) (미진행시 공백) |
-| 회원가입 API | /join  | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link](#)                 |
+| 로그인 API   | /login | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link] (미진행시 공백) |
+| 회원가입 API | /join  | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link]                 |
 | ...          |        |            |              |            |          |                           |
 
 
@@ -109,7 +109,7 @@
 1. Test Database 환경 및 Test Data Query [[link](https://github.com/rdevnoah/noahshop/wiki/Test-Database-%ED%99%98%EA%B2%BD-%EB%B0%8F-Test-Data-Query)]
 2. MSA를 기반한 API 서버 구현 시 기존 목표와 현재 구성 [[link](https://github.com/rdevnoah/noahshop/wiki/MSA%EB%A5%BC-%EA%B8%B0%EB%B0%98%ED%95%9C-API-%EC%84%9C%EB%B2%84-%EA%B5%AC%ED%98%84-%EC%8B%9C-%EA%B8%B0%EC%A1%B4-%EB%AA%A9%ED%91%9C%EC%99%80-%ED%98%84%EC%9E%AC-%EA%B5%AC%EC%84%B1)]
 3. 개인정보 암호화 방식 선택 [[link](https://github.com/rdevnoah/noahshop/wiki/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4-%EC%95%94%ED%98%B8%ED%99%94-%EB%B0%A9%EC%8B%9D-%EC%84%A0%ED%83%9D)]
-4. DB테이블 수정사항 [link] 
+4. DB테이블 수정사항 [[link](https://github.com/rdevnoah/noahshop/wiki/ERD-%EC%88%98%EC%A0%95)] 
 5. Redis를 이용한 장바구니 구현 과정 [link]
 6. 부족한 사항 [link]
 
