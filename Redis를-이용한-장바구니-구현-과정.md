@@ -162,7 +162,7 @@ public interface CartRepository extends CrudRepository<CartVo, String> {
 
 
 
-- insert할 준비는 다 되었고, 나머지 구현은 데이터를 가져오고, 로그인 시에 String 값으로 아래의 형태처럼 데이터를 저장한다.
+- insert할 준비는 다 되었고, 나머지 구현은 데이터를 가져오고, 로그인 시에 String 값으로 아래의 형태처럼 저장된 데이터를 가져오 Parsing 한 뒤, session에 fetch 하는 로직만 추가하면 된다.
 
   `6,19:7,20:` - `상품번호,수량:상품번호,수량:`
 
