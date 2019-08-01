@@ -106,7 +106,7 @@
 
 ### 바로가기 Link
 
-1. Test Database 환경 및 Test Data Query [link]
+1. Test Database 환경 및 Test Data Query [link](https://github.com/rdevnoah/noahshop/wiki/Test-Database-%ED%99%98%EA%B2%BD-%EB%B0%8F-Test-Data-Query)
 2. MSA를 기반한 API 서버 구현 시 기존 목표와 현재 구성 [link]
 3. 개인정보 암호화 방식 선택 [link]
 4. DB테이블 수정사항 [link] 
