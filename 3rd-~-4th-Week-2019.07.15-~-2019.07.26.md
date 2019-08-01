@@ -1,5 +1,5 @@
 #### 과제
-
+[link](https://github.com/rdevnoah/noahshop/wiki/회원가입API)
 > 1. 2주차의 Swagger의 API 사양이 어떤 시나리오를 거쳐 완료되었는지에 대한 결과물을 작성한다.
 >
 >  ㄴ java task(어떤 테스트케이스를 사용해서 어떤 결과가 나왔는지에 대한 결과)
