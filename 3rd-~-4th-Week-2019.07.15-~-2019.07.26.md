@@ -36,69 +36,69 @@
 
 작업 계획
 
-| API 목록     | URL    | 예상일정   | 예상소요시간 | 개발일정   | 개발시간 | 작업결과서                |
-| ------------ | ------ | ---------- | ------------ | ---------- | -------- | ------------------------- |
-| 로그인 API   | /login | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link] (미진행시 공백) |
-| 회원가입 API | /join  | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link]                 |
-| ...          |        |            |              |            |          |                           |
+> | API 목록     | URL    | 예상일정   | 예상소요시간 | 개발일정   | 개발시간 | 작업결과서                |
+> | ------------ | ------ | ---------- | ------------ | ---------- | -------- | ------------------------- |
+> | 로그인 API   | /login | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link] (미진행시 공백) |
+> | 회원가입 API | /join  | 2019.07.15 | 3H           | 2019.07.16 | 4H       | [link]                 |
+> | ...          |        |            |              |            |          |                           |
 
 
 
 <API 작업 결과 양식 - API별> (작업결과서 link의 내용)
 
-- Request
-
-  Post
-
-  Params:
-
-  ​	user_id = 사용자 ID
-
-  ​	user_pwd = 사용자 비밀번호
-
-  ​	client_ip = 사용자 접근 IP
-
-- Response
-
-  Response Code : 200 : 성공
-
-  ​	……..<성공 케이스>
-
-  Response Code : 400 : 실패
-
-  ​	case1. 사용자ID 형식 오류
-
-  ​		<내용>
-
-  ​	case2. 사용자 ID값 없음
-
-  ​		<내용>
-
-- 동작 Code
-
-  a.java - github link
-
-  ```java
-  // critical codes...
-  ```
-
-  b.java - github link
-
-  ```java
-  // critical codes...
-  ```
-
-- TC Code
-
-  aTest.java - github link
-
-  ```java
-  // critical codes...
-  ```
-
-- Appendix.
-
-  - 생각한 일정대로 나오지 않았다면, 이유 Comment
+> - Request
+>
+>   Post
+>
+>   Params:
+>
+>   ​	user_id = 사용자 ID
+>
+>   ​	user_pwd = 사용자 비밀번호
+>
+>   ​	client_ip = 사용자 접근 IP
+>
+> - Response
+>
+>   Response Code : 200 : 성공
+>
+>   ​	……..<성공 케이스>
+>
+>   Response Code : 400 : 실패
+>
+>   ​	case1. 사용자ID 형식 오류
+>
+>   ​		<내용>
+>
+>   ​	case2. 사용자 ID값 없음
+>
+>   ​		<내용>
+>
+> - 동작 Code
+>
+>   a.java - github link
+>
+>   ```java
+>   // critical codes...
+>   ```
+>
+>   b.java - github link
+>
+>   ```java
+>   // critical codes...
+>   ```
+>
+> - TC Code
+>
+>   aTest.java - github link
+>
+>   ```java
+>   // critical codes...
+>   ```
+>
+> - Appendix.
+>
+>   - 생각한 일정대로 나오지 않았다면, 이유 Comment
 
 
 
