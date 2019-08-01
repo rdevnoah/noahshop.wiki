@@ -165,13 +165,13 @@
 
 ### ETC Todo
 
-- 테스트 DB Column 구성
-- jUnit init() 구성 : 테스트시 DB컬럼 초기화 작업 - (항상 깨끗한 테스트 환경)
+- ~~테스트 DB Column 구성~~
+- ~~jUnit init() 구성 : 테스트시 DB컬럼 초기화 작업 - (항상 깨끗한 테스트 환경)~~
 - Spring Data Redis 테스트
-  - Redis 설치 
+  - ~~Redis 설치~~ 
   - Lettuce vs ~~Jedis~~
-    - Lettuce Connector Configuration
-  - 장바구니 : Redis 연동 테스트
+    - ~~Lettuce Connector Configuration~~
+  - ~~장바구니 : Redis 연동 테스트~~
 
 ------
 
